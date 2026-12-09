@@ -1,7 +1,6 @@
 # 🛒 Dashboard de Compras
 
-**Herramienta:** Looker Studio · **Tipo:** Proyecto académico · **Datos:** simulados
-**Materia:** Análisis y exploración de datos (IFTS Nº33)
+**Herramienta:** Looker Studio · **Tipo:** Proyecto académico · **Datos:** simulados · **Materia:** Análisis y exploración de datos (IFTS Nº33)
 
 ## 🎯 Objetivo
 Explorar **el circuito de compras**: solicitudes, órdenes, contratos, facturación por proveedor y estado de las entregas.
