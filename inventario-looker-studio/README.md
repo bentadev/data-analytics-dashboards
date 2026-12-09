@@ -1,7 +1,6 @@
 # 📦 Dashboard de Inventario
 
-**Herramienta:** Looker Studio · **Tipo:** Proyecto académico · **Datos:** simulados
-**Materia:** Análisis y exploración de datos (IFTS Nº33)
+**Herramienta:** Looker Studio · **Tipo:** Proyecto académico · **Datos:** simulados · **Materia:** Análisis y exploración de datos (IFTS Nº33)
 
 ## 🎯 Objetivo
 Monitorear **el stock, los pedidos y la relación con proveedores** de una red de ferreterías con depósitos y sucursales.
