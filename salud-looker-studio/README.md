@@ -1,8 +1,8 @@
 # 🏥 OSPeCon – Tablero de Control para la Gestión de Salud
 
-![Looker Studio](https://shields.io)
-![MySQL](https://shields.io)
-![Data Warehouse](https://shields.io)
+![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?logo=looker&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
+![Data Warehouse](https://img.shields.io/badge/Data%20Warehouse-6B7280?logo=databricks&logoColor=white)
 
 Tablero interactivo en **Looker Studio** respaldado por consultas **SQL (MySQL)** y un **Modelo Dimensional (Data Warehouse)** diseñado bajo metodología Kimball para el seguimiento operativo de centros de atención médica, turnos, recetas digitales y afiliados.
 
