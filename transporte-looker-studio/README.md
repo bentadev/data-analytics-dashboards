@@ -1,7 +1,6 @@
 # 🚚 Dashboard de Transporte
 
-**Herramienta:** Looker Studio · **Tipo:** Proyecto académico · **Datos:** simulados
-**Materia:** Análisis y exploración de datos (IFTS Nº33)
+**Herramienta:** Looker Studio · **Tipo:** Proyecto académico · **Datos:** simulados · **Materia:** Análisis y exploración de datos (IFTS Nº33)
 
 ## 🎯 Objetivo
 Dar a un gerente de logística una vista rápida de **la disponibilidad de la flota, la operación de viajes y los costos de mantenimiento**.
