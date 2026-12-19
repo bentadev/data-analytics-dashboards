@@ -23,5 +23,4 @@ Explorar **el circuito de compras**: solicitudes, órdenes, contratos, facturaci
 Base de datos relacional **compras** con datos simulados.
 
 ## 🔗 Ver el dashboard
-- 🌐 [Abrir en Looker Studio](https://datastudio.google.com/s/t00cKz5qpnU)
 - 📄 [PDF del dashboard](./dashboard.pdf)
