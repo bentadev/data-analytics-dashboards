@@ -22,5 +22,4 @@ Monitorear **el stock, los pedidos y la relación con proveedores** de una red d
 Base de datos relacional **Inventario** con datos simulados.
 
 ## 🔗 Ver el dashboard
-- 🌐 [Abrir en Looker Studio](https://datastudio.google.com/s/j9dllf-lYUQ)
 - 📄 [PDF del dashboard](./dashboard.pdf)
