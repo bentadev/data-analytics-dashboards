@@ -24,5 +24,4 @@ Dar a un gerente de logística una vista rápida de **la disponibilidad de la fl
 Base de datos relacional **Transporte** con datos simulados.
 
 ## 🔗 Ver el dashboard
-- 🌐 [Abrir en Looker Studio](https://datastudio.google.com/s/ms6CGjTyzoI)
 - 📄 [PDF del dashboard](./dashboard.pdf)
